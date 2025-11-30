@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "415054461058",
+    "project_id": "planetplant-aed93",
+    "storage_bucket": "planetplant-aed93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415054461058:android:99806cd63fda1ff9a8dc9b",
+        "android_client_info": {
+          "package_name": "com.yassine.planetplant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxCmahimf1KlkDQqy2_WAAzIw6EgJ879Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415054461058:android:59e37b0b10922531a8dc9b",
+        "android_client_info": {
+          "package_name": "com.yassine.test_call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxCmahimf1KlkDQqy2_WAAzIw6EgJ879Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
